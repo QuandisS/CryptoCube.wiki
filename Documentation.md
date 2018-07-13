@@ -8,4 +8,5 @@
 4. The program will encrypt your message and put two files (**.ccm** and **.cck**) in the directory whose name you specified earlier
 
 ***
-* To _**decrypt **_ your message you have to do these steps:
+* To **_decrypt_** your message you have to do these steps:
+1. Enter a decrypting mode by 
