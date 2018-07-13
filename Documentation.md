@@ -25,6 +25,7 @@
 `[E/D/Q]>>dev`
 * And then you will see this:  
 `CC-Dev-console>>`
+* To exit dev-console type `q`
 ### Here are the settings and actions that you can perform in this console:  
 1. **Multiple rotation** function. This setting changes the encryption and decryption algorithm. When it is **turned off**, all message cubes are rotated by one set of commands (key). **When enabled**, each cube rotates by an individual set of commands, and the key at the output will be much longer. At this point, enabling this setting will break the encryption.  
 `CC-Dev-console>>mr on` will turn on the setting  
